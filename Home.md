@@ -1,4 +1,8 @@
+<div align="center">
+
 # Avarwand Batch File Zipper (ABFZ)
+
+</div>
 
 **ABFZ** is a free, offline Windows GUI tool for batch-compressing files and folders, with optional per-item password protection.
 
