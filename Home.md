@@ -2,7 +2,7 @@
 
 **ABFZ** is a free, offline Windows GUI tool for batch-compressing files and folders, with optional per-item password protection.
 
-Point it at a pile of files (or folders), and it produces one archive per item — each with its own randomly generated password if you want protection, all tracked in a CSV report. No cloud, no telemetry, nothing leaves your machine.
+Point it at a pile of files (or folders), and it produces one archive per item, each with its own randomly generated password if you want protection, all tracked in a CSV report. No cloud, no telemetry, nothing leaves your machine.
 
 - **Current version:** 1.4.3
 - **Platform:** Windows 10 / 11 (PowerShell 5.1+, WPF GUI)
@@ -25,7 +25,7 @@ Point it at a pile of files (or folders), and it produces one archive per item �
 
 ## Quick Start
 
-1. Run `ABFZ.ps1` (or the packaged `.exe`) — no install needed.
+1. Run `ABFZ`
 2. Choose **Select Files** or **Select Folders** mode and add your items (buttons or drag & drop).
 3. Optionally set an output folder, enable password protection, and pick ZIP or RAR.
 4. Click **Start Compression**.
@@ -35,10 +35,10 @@ See the [Usage Guide](Usage-Guide) for the full walkthrough.
 
 ## At a Glance
 
-- One archive per file/folder — never one big archive of everything
+- One archive per file/folder, never one big archive of everything
 - Optional AES-256 password protection, unique 16-character password per item by default
 - Built-in ZIP needs no extra tools; password-protected ZIP and RAR need WinRAR and/or 7-Zip
-- Existing archives are never overwritten — they're skipped automatically
+- Existing archives are never overwritten, they're skipped automatically
 - Fully offline; no data collection of any kind
 
 Questions or bugs? See [Troubleshooting & FAQ](Troubleshooting-and-FAQ) or reach out via the contact info on the [main repo page](https://github.com/avarwand/A-Batch-File-Zipper).
