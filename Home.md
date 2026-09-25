@@ -8,6 +8,16 @@
 **ABFZ** is a free, offline Windows GUI tool for batch-compressing files and folders, with optional per-item password protection.
 Point it at a pile of files (or folders), and it produces one archive per item, each with its own randomly generated password if you want protection, all tracked in a CSV report. No cloud, no telemetry, nothing leaves your machine.
 
+---
+
+## 🎬 Demo & Tutorial:
+The **Presentation** , a **Tutorial** of the tool and
+the **`Password`** for the downloaded file can be found in the following video:
+
+[ABFZ Tutorial](https://www.youtube.com/watch?v=u7cQfEtE-iY)
+
+---
+
 - **Current version:** 1.4.3
 - **Platform:** Windows 10 / 11 (PowerShell 5.1+, WPF GUI)
 - **License:** Freeware ([details](License))
