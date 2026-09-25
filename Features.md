@@ -1,5 +1,3 @@
-# Features
-
 - **Batch compress unlimited files and folders** in one operation
 - **Two modes**: Select Files (one archive per file) or Select Folders (one archive per folder, contents intact)
 - **Drag and drop** support for both files and folders

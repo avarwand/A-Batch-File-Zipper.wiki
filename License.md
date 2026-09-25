@@ -1,5 +1,3 @@
-# License
-
 ABFZ is **freeware**, released under a custom End User License Agreement (EULA) by Avarwand.
 
 ## In Short

@@ -1,4 +1,3 @@
-# Changelog
 
 ## 1.4
 

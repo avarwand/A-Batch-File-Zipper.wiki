@@ -1,5 +1,3 @@
-# Password Protection & CSV Reports
-
 ## How Passwords Are Generated
 
 When password protection is enabled, ABFZ generates a **separate, unique password for every single item**, no password is ever reused across a batch. Passwords are:
