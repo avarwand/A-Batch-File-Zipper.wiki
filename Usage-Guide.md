@@ -1,5 +1,3 @@
-# Usage Guide
-
 ## Select Files vs. Select Folders
 
 ABFZ has two modes, chosen via the tabs at the top of the window. Switching tabs clears the visible list (each mode keeps its own separate item list, so switching back restores it).

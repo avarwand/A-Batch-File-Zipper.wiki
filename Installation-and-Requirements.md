@@ -1,11 +1,9 @@
-# Installation & Requirements
-
 ## System Requirements
 
 - Windows 10 or Windows 11
 - PowerShell 5.1 or later (included with Windows) if running the `.ps1` script directly
 - .NET Framework (included with Windows, provides the WPF GUI)
-- No installation, admin rights, or internet connection required
+- No admin rights and No internet connection required
 
 ## Running ABFZ
 

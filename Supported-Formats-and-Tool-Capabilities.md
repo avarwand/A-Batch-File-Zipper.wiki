@@ -1,5 +1,3 @@
-# Supported Formats & Tool Capabilities
-
 ## What Each Format Needs
 
 | Format | Tools needed | What ABFZ uses |
