@@ -1,5 +1,3 @@
-# Troubleshooting & FAQ
-
 ## Common Messages
 
 **"Password-protected ZIP requires 7-Zip or WinRAR"**

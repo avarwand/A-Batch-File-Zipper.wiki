@@ -1,5 +1,3 @@
-## Privacy
-
 ABFZ runs **entirely offline**. It does not collect, store, or transmit any personal data, usage statistics, or telemetry of any kind. Your files never leave your machine, all compression happens locally using PowerShell's built-in engine or a locally installed copy of WinRAR/7-Zip.
 
 ## What ABFZ Does and Doesn't Touch
